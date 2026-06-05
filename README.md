@@ -1,6 +1,16 @@
 <img src="https://github.com/thewh1teagle/mobslide/assets/61390950/1286d350-36e9-4c78-b2ef-800aa8f23865" width="130px" height="130px" />
 
-# mobslide
+# mobslide (Custom Fork)
+
+> [!NOTE]
+> **Fork Credits & Disclaimer:**
+> This repository is a fork of the original [mobslide](https://github.com/thewh1teagle/mobslide) project by [thewh1teagle](https://github.com/thewh1teagle). All credits for the core remote presentation controller go to the original creator.
+> 
+> In this fork, we have added advanced interactive controller options:
+> * **Shake to Next Slide:** Shake your phone to trigger a slide transition.
+> * **Back Tap Gestures:** Double-tap the back of your phone to go forward, and triple-tap to go back.
+> * **Bluetooth Earbud Media Controls:** Control slides using the physical buttons (Play/Pause, Next, Previous) on your Bluetooth headphones or earbuds.
+> * **Settings Panel:** A dedicated toggles interface on the mobile web page to switch between these alternative control modes.
 
 Turn your smartphone into presentation remote controller
 
